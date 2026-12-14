@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering</title>
-  <link rel="stylesheet" href="assets/bulma.min.css">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body id="home">
   <nav aria-label="Page sections">
@@ -39,14 +39,14 @@
       <span>† denotes Corresponding Author</span>
     </p>
     <div class="resources">
-      <button disabled><img src="assets/arxiv.svg" alt="">arXiv <small>Coming soon</small></button>
-      <button disabled><img src="assets/github.svg" alt="">Code <small>Coming soon</small></button>
+      <button disabled><img src="static/icons/arxiv.svg" alt="">arXiv <small>Coming soon</small></button>
+      <button disabled><img src="static/icons/github.svg" alt="">Code <small>Coming soon</small></button>
     </div>
     <p class="summary text-block"><strong>TL;DR</strong> We introduce PoseSpecGS, a Gaussian splatting framework for multimodal novel-view synthesis, with Spectrum-Response Rendering for shared scene modeling and Cross-Modal Alignment for camera registration and pose refinement.</p>
   </header>
   <main>
     <figure class="teaser">
-      <a class="float-module" href="assets/teaser.webp"><img src="assets/teaser.webp" width="2300" height="896" alt="RGB, near-infrared, multispectral, and monochrome observations of plants and corresponding novel views."></a>
+      <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/teaser.webp"><img src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/teaser.webp" width="2300" height="896" alt="RGB, near-infrared, multispectral, and monochrome observations of plants and corresponding novel views."></a>
       <figcaption>PoseSpecGS synthesizes multimodal novel views from RGB, near-infrared, multispectral, and monochrome observations. We do not require synchronized frame correspondences or known cross-sensor extrinsics.</figcaption>
     </figure>
     <section id="abstract">
@@ -59,20 +59,20 @@
     </section>
     <section id="video">
       <h2>Video</h2>
-      <video class="video-slot float-module" controls playsinline preload="none" poster="assets/video-poster.jpg" width="1920" height="1080" aria-label="PoseSpecGS overview">
-        <source src="assets/PoseSpecGS_for_webpage.mp4" type="video/mp4">
-        <a href="assets/PoseSpecGS_for_webpage.mp4">Download video</a>
+      <video class="video-slot float-module" controls playsinline preload="none" poster="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/video-poster.jpg" width="1920" height="1080" aria-label="PoseSpecGS overview">
+        <source src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/videos/PoseSpecGS_for_webpage.mp4" type="video/mp4">
+        <a href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/videos/PoseSpecGS_for_webpage.mp4">Download video</a>
       </video>
     </section>
     <section id="method">
       <h2>Method Overview</h2>
       <figure>
-        <a class="float-module" href="assets/pipeline.webp"><img src="assets/pipeline.webp" width="2300" height="732" alt="Cross-Modal Alignment, Latent Spectral Scene Representation, and Spectrum-Response Rendering."></a>
+        <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/pipeline.webp"><img src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/pipeline.webp" width="2300" height="732" alt="Cross-Modal Alignment, Latent Spectral Scene Representation, and Spectrum-Response Rendering."></a>
       </figure>
       <div class="method-details">
         <figure class="image-formation">
-          <a class="float-module" href="assets/image-formation.png">
-            <img src="assets/image-formation.png" width="1600" height="686" alt="Two sensor response functions integrate the same spectral radiance to produce different channel measurements.">
+          <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/image-formation.png">
+            <img src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/image-formation.png" width="1600" height="686" alt="Two sensor response functions integrate the same spectral radiance to produce different channel measurements.">
           </a>
           <figcaption><strong>Image-formation model.</strong> The physical image-formation model motivates our Spectrum-Response Rendering design.</figcaption>
         </figure>
@@ -88,7 +88,7 @@
       </div>
       <div class="gallery" id="mms">
         <figure>
-          <a class="float-module" href="assets/MMS-DATA.webp"><img src="assets/MMS-DATA.webp" width="2300" height="1411" alt="RGB, Mono, NIR, Polar, and MS images with ground truth in the first row and PoseSpecGS in the last row."></a>
+          <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/MMS-DATA.webp"><img src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/MMS-DATA.webp" width="2300" height="1411" alt="RGB, Mono, NIR, Polar, and MS images with ground truth in the first row and PoseSpecGS in the last row."></a>
           <figcaption>Qualitative MMS-DATA comparison.</figcaption>
         </figure>
       </div>
@@ -99,7 +99,7 @@
           <button aria-label="Next figure">›</button>
         </div>
         <figure>
-          <a class="float-module" href="assets/RGBT-Scene.webp"><img src="assets/RGBT-Scene.webp" width="2300" height="1414" alt="RGB and thermal ground truth alongside thermal renderings, with PoseSpecGS in the last column."></a>
+          <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/RGBT-Scene.webp"><img src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/RGBT-Scene.webp" width="2300" height="1414" alt="RGB and thermal ground truth alongside thermal renderings, with PoseSpecGS in the last column."></a>
           <figcaption>Qualitative RGBT-Scenes comparison.</figcaption>
         </figure>
       </div>
@@ -110,7 +110,7 @@
           <button aria-label="Next figure">›</button>
         </div>
         <figure>
-          <a class="float-module" href="assets/ms.png"><img loading="lazy" src="assets/ms.png" width="2000" height="2505" alt="Qualitative MS-Splatting dataset results: ground truth, PoseSpecGS renderings, and error maps for RGB, G, R, RE, and NIR."></a>
+          <a class="float-module" href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/ms.png"><img loading="lazy" src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/ms.png" width="2000" height="2505" alt="Qualitative MS-Splatting dataset results: ground truth, PoseSpecGS renderings, and error maps for RGB, G, R, RE, and NIR."></a>
           <figcaption>Qualitative MS-Splatting dataset results: ground truth, PoseSpecGS renderings, and error maps for RGB, G, R, RE, and NIR.</figcaption>
         </figure>
       </div>
@@ -119,10 +119,10 @@
       <h2>Extensibility to Time-Varying RGB–Thermal Scenes</h2>
       <p class="text-block">We evaluate the time-conditioned extension on the RHD dataset for joint RGB and time-varying thermal reconstruction.</p>
       <video id="rhd" class="video-slot float-module" muted loop controls playsinline preload="none"
-             width="1920" height="900" poster="assets/rhd-poster.jpg"
+             width="1920" height="900" poster="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/images/rhd-poster.jpg"
              aria-label="RHD scenes comparing RGB, static thermal and three dynamic thermal views">
-        <source src="assets/rhd-scenes.mp4" type="video/mp4">
-        <a href="assets/rhd-scenes.mp4">Download RHD video</a>
+        <source src="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/videos/rhd-scenes.mp4" type="video/mp4">
+        <a href="https://raw.githubusercontent.com/Leo11-strive/open_access_assets/main/PoseSpecGS/videos/rhd-scenes.mp4">Download RHD video</a>
       </video>
     </section>
     <section id="transfer">
@@ -204,6 +204,6 @@
     </section>
   </main>
   <footer class="has-text-centered">Website adapted from <a href="https://zju3dv.github.io/PhysSkin_plus/">PhysSkin++</a> and <a href="https://zju3dv.github.io/PhysSkin/">PhysSkin</a>.</footer>
-  <script src="assets/page.js"></script>
+  <script src="static/js/page.js"></script>
 </body>
 </html>

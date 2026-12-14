@@ -125,7 +125,7 @@ a.float-module img { border-radius:inherit; }
 
 @font-face {
   font-family:"Google Sans";
-  src:url("google-sans-latin.woff2") format("woff2");
+  src:url("../fonts/google-sans-latin.woff2") format("woff2");
   font-display:swap;
 }
 .authors {
