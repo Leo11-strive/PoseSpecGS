@@ -43,7 +43,6 @@ h2 { font-size:clamp(26px,3vw,36px); text-align:center; max-width:var(--media-wi
 .datasets button,.pager button { font-size:15px; border-radius:25px; background:#edf2f6; padding:8px 18px; }
 .datasets button[aria-pressed=true],.pager button:hover { background:var(--accent); color:white; }
 .gallery { margin-top:18px; }
-#ms figure { max-width:640px; }
 .pager { gap:12px; width:fit-content; margin:0 auto 16px; padding:5px; border-radius:30px; position:sticky; top:78px; background:white; box-shadow:0 2px 12px #152a4015; }
 .pager button { font:26px/36px Arial; width:36px; padding:0; }
 output { font:15px Arial; font-variant-numeric:tabular-nums; }
