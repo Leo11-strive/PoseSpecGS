@@ -49,8 +49,8 @@ output { font:15px Arial; font-variant-numeric:tabular-nums; }
 #dynamic p { text-align:center; text-wrap:balance; }
 .metrics { overflow:auto; margin:28px auto 0; max-width:var(--text-width); }
 table { width:100%; background:white; font-variant-numeric:tabular-nums; }
-caption { padding-bottom:12px; }
-td,th,table th:not([align]) { text-align:center; vertical-align:middle; border-bottom:1px solid #dae2ec; padding:10px 6px; }
+caption { padding-bottom:12px; text-align:center; font-weight:400; }
+#transfer td, #transfer th { text-align:center; vertical-align:middle; border-bottom:1px solid #dae2ec; padding:10px 6px; }
 footer { padding:28px; font-size:14px; }
 @media(prefers-reduced-motion:no-preference) {
   html { scroll-behavior:smooth; }
@@ -70,7 +70,6 @@ footer { padding:28px; font-size:14px; }
   .summary { text-align:left; }
   .datasets { gap:4px; font-size:13px; }
   .datasets button { font-size:13px; padding:9px 7px; }
-  td,th,table th:not([align]) { padding:8px 3px; font-size:13px; }
 }
 
 /* Adapted from PhysSkin++ static/css/navbar.css */
@@ -81,7 +80,7 @@ footer { padding:28px; font-size:14px; }
 }
 .prose { max-width:var(--text-width); margin:auto; }
 .prose p:first-child { margin-top:0; }
-.prose, p.float-module, figcaption.float-module { padding:12px 0; }
+.prose, .text-block { padding:12px 0; }
 a.float-module img { border-radius:inherit; }
 .video-slot.float-module:is(:not(:hover), :fullscreen) { transform:none; box-shadow:none; }
 .pager { z-index:1; }
@@ -98,7 +97,6 @@ a.float-module img { border-radius:inherit; }
 
 #transfer h3 { color:var(--ink); font-size:clamp(20px,2vw,24px); font-weight:600; text-align:center; text-wrap:balance; line-height:1.3; margin:28px auto 0; }
 #transfer .note { font-size:15px; text-align:center; }
-#reuse caption { font-weight:600; color:var(--ink); }
 #reuse tr > :nth-last-child(2) { background:#edf0f3; }
 #adaptation td:first-of-type { max-width:180px; }
 @media(max-width:600px) {
